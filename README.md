@@ -3,7 +3,7 @@
 # 👋 Hi, I'm Kunal Shedge!
 ### Data Analyst & Data Science Professional | Machine Learning • Python • SQL • Power BI
 
-**[🔗 LinkedIn](https://linkedin.com)** • **[📧 Email Me](mailto:kunalshedge7212@gmail.com)** • **[💻 GitHub Portfolio](https://github.com)**
+**[🔗 LinkedIn](PASTE-LINKEDIN-URL)** • **[📧 Email Me](mailto:kunalshedge7212@gmail.com)** • **[💻 GitHub Portfolio](PASTE-GITHUB-PROFILE-URL)**
 
 </div>
 
@@ -34,11 +34,11 @@
 
 | Project | Domain | Tools Used | Key Highlights & Repo |
 | :--- | :--- | :--- | :--- |
-| **Food Delivery Performance & Operations Analytics** | Food Tech & Logistics | `Python` `Oracle SQL` `Power BI` | End-to-end analysis of Swiggy restaurant orders, delivery delays, and rider efficiency. [**View Repo →**](https://github.com) |
-| **Customer Churn Prediction** | Machine Learning & Retention | `Python` `Scikit-Learn` `EDA` | Predictive ML classification pipeline identifying at-risk customers and key churn drivers. [**View Repo →**](https://github.com) |
-| **Retail Demand Forecasting** | Machine Learning & Retail | `Python` `Pandas` `Forecasting` | Historical sales analysis and predictive demand modeling to optimize inventory planning. [**View Repo →**](https://github.com) |
-| **Amazon Sales Data Analytics** | E-Commerce & Retail | `Python` `SQL` `Power BI` | Sales trend decomposition, product category performance, and revenue KPIs. [**View Repo →**](https://github.com) |
-| **E-Commerce Sales Performance Analytics** | Retail Analytics | `Python` `Pandas` `Matplotlib` | Customer purchasing behavior, sales distribution, and visual EDA insights. [**View Repo →**](https://github.com) |
+| **Food Delivery Performance & Operations Analytics** | Food Tech & Logistics | `Python` `Oracle SQL` `Power BI` | End-to-end analysis of Swiggy restaurant orders, delivery delays, and rider efficiency. [**View Repo →**](PASTE-SWIGGY-REPO-URL) |
+| **Customer Churn Prediction** | Machine Learning & Retention | `Python` `Scikit-Learn` `EDA` | Predictive ML classification pipeline identifying at-risk customers and key churn drivers. [**View Repo →**](PASTE-CHURN-REPO-URL) |
+| **Retail Demand Forecasting** | Machine Learning & Retail | `Python` `Pandas` `Forecasting` | Historical sales analysis and predictive demand modeling to optimize inventory planning. [**View Repo →**](PASTE-FORECAST-REPO-URL) |
+| **Amazon Sales Data Analytics** | E-Commerce & Retail | `Python` `SQL` `Power BI` | Sales trend decomposition, product category performance, and revenue KPIs. [**View Repo →**](PASTE-AMAZON-REPO-URL) |
+| **E-Commerce Sales Performance Analytics** | Retail Analytics | `Python` `Pandas` `Matplotlib` | Customer purchasing behavior, sales distribution, and visual EDA insights. [**View Repo →**](PASTE-ECOMMERCE-REPO-URL) |
 
 ---
 
