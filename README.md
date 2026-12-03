@@ -3,9 +3,7 @@
 # 👋 Hi, I'm Kunal Shedge!
 ### Data Analyst & Data Science Professional | Turning Raw Data into Business Impact
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:kunalshedge7212@gmail.com)
-[![GitHub](https://shields.io)](https://github.com)
+**[🔗 LinkedIn](https://linkedin.com)** • **[📧 Email Me](mailto:kunalshedge7212@gmail.com)** • **[💻 GitHub Portfolio](https://github.com)**
 
 </div>
 
@@ -13,25 +11,20 @@
 
 ### 🧑‍💻 About Me
 - 🎓 **Information Technology Graduate** from **Bhavans College, Mumbai**.
-- 💼 **Data Science Intern** at **Codec Technologies** (Customer Churn Prediction & Retail Demand Forecasting) and **Data Analytics with AI Intern** via **IBM SkillsBuild & AICTE**.
-- 📊 Skilled in **Data Cleaning, Exploratory Data Analysis (EDA), Statistical Modeling, and Interactive BI Dashboards**.
+- 💼 **Data Science Intern** at **Codec Technologies** (*Customer Churn Prediction* & *Retail Demand Forecasting*) and **Data Analytics with AI Intern** via **IBM SkillsBuild & AICTE**.
+- 📊 Experienced in **Data Cleaning, Exploratory Data Analysis (EDA), Statistical Modeling, and Interactive BI Dashboards**.
 - 📍 Based in **Mumbai, Maharashtra, India** — open to **Data Analyst** and **Data Science** roles.
 
 ---
 
 ### 🛠️ Tech Stack & Certifications
 
-<p align="left">
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="SQL" />
-  <img src="https://shields.io" alt="Power BI" />
-  <img src="https://shields.io" alt="Pandas" />
-  <img src="https://shields.io" alt="NumPy" />
-  <img src="https://shields.io" alt="Scikit-Learn" />
-  <img src="https://shields.io" alt="Excel" />
-  <img src="https://shields.io" alt="Jupyter" />
-  <img src="https://shields.io" alt="Git" />
-</p>
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Programming & ML** | `Python` `Pandas` `NumPy` `Scikit-Learn` `Matplotlib` `Seaborn` `Jupyter` |
+| **Databases & Querying** | `SQL` `Oracle SQL` `Window Functions` `CTEs` `Joins` |
+| **BI & Visualization** | `Power BI` `DAX` `Data Modeling` `Advanced Excel` |
+| **Cloud & Tools** | `AWS` `Git` `GitHub` |
 
 - **Certifications:** IBM SkillsBuild Data Fundamentals • Deloitte Australia Data Analytics Simulation • Oracle SQL, Python, Machine Learning, AWS & Advanced Excel (NetTech India).
 
@@ -47,9 +40,6 @@
 
 ---
 
-### 📈 GitHub Activity & Stats
-
-<div align="center">
-  <img height="165em" src="https://vercel.app" alt="Kunal's GitHub Stats" />
-  <img height="165em" src="https://vercel.app" alt="Top Languages" />
-</div>
+### 🎯 Current Focus
+- Building end-to-end **Data Analytics & Machine Learning** projects that solve real operational and business problems.
+- Publishing clean **SQL + Python + Power BI** case studies with interactive dashboards and executive reports.
